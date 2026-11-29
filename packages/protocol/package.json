@@ -11,9 +11,9 @@
 		"test": "bun test"
 	},
 	"dependencies": {
-		"@ai-sdk/google-vertex": "^5.0.142",
+		"@ai-sdk/google-vertex": "^5.0.149",
 		"@google-cloud/storage": "^9",
-		"ai": "^7.0.177",
+		"ai": "^7.0.184",
 		"mupdf": "^1.28.6",
 		"zod": "^4.6.7"
 	}
